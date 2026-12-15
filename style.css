@@ -102,3 +102,17 @@ nav a {
 .my-world h3 {
     color: #805536;
 }
+
+
+
+.photo {
+    width: 250px;
+    padding: 20px;
+    border-right: 1px solid black;
+}
+
+.photo img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+}
